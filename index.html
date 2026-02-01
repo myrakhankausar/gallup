@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        padding: 0%;
+        margin: 0%;
+        box-sizing: border-box;
+    }
+    .boxes{
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+    }
+    .top-1{
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        width:600px;
+        margin-left: auto;
+        font-size: 14px;
+    }
+    hr{
+        height: 30px;
+    }
+    .hrhr{
+        border: none;
+        height: 1px;
+        background-color: #ccc;
+    }
+    .search{
+        width: 40px;
+        height: 40px;
+    }
+    .right{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .left{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .top-2{
+        display: flex;
+        justify-content: space-between;
+        font-size: 16px;
+        height: 50px;
+    }
+    .img{
+        height: 180px;
+        width: 350px;
+    }
+    .workplace{
+        display: flex;
+        flex-direction: column;
+        width: 350px;
+    }
+    .box-1{
+        display: flex;
+        flex-direction: row;
+        gap:30px;
+        justify-content: center;
+    }
+    .imgg{
+        height: 140px;
+        width: 260px;
+    }
+    .world{
+        display: flex;
+        flex-direction: column;
+        width: 270px;
+    }
+    .trending{
+        display: flex;
+        flex-direction: column;
+        width: 260px;
+        gap:15px;
+    }
+    .vol{
+        border-left: 3px solid green;
+        padding-right: 10px;
+        height: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .box-2{
+        display: flex;
+        flex-direction: row;
+        gap:15px;
+        justify-content: center;
+    }
+    .box-3{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 13px;
+    }
+    .imggg{
+        height: 130px;
+        width: 180px;
+    }
+    .graph{
+        display: flex;
+        flex-direction: column;
+        width: 180px;
+        height: 230px;
+        gap: 15px;
+    }
+    .indicator{
+        font-size: 20px;
+    }
+    .graphgs{
+        display: flex;
+        flex-direction: row;
+        gap:15px;
+    }
+    .glob{
+        margin-left: -750px;
+    }
+    .box-4{
+        background-color: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        height: 250px;
+    }
+     .box-5{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 35px;
+    }
+    .west{
+        display: flex;
+        text-align: center;
+    }
+    .view{
+        padding: 10px;
+        background-color: green;
+        border: none;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+    .view:hover{
+        background-color: black;
+        border: 1px solid green;
+        color: white;
+        border-radius: 5px;
+    }
+    .col{
+        width:500px;
+        font-size: 20px;
+    }
+    .imgggg{
+        width: 400px;
+        height: 200px;
+        border-radius: 2px;
+    }
+    .row{
+        display: flex;
+        flex-direction: row;
+    }
+    .toge{
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+    }
+    .imggggg{
+        width:300px;
+        height: 120px;
+    }
+    .el1{
+        display: flex;
+        flex-direction: column;
+    }
+    .report{
+        color: green;
+        font-size: 20px;
+        font-weight: 800;
+    }
+    .els{
+        display: flex;
+        flex-direction: row;
+        gap:25px;
+    }
+    .box-6{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .reports{
+        margin-left: -1090px;
+    }
+    .bd{
+        width: 170px;
+        height: 220px;
+        gap:25px;
+        padding: 8px;
+        border: 1px solid black;
+        border-radius: 5px;
+    }
+    .bd:hover{
+        background-color: rgb(222, 222, 222);
+    }
+    .experience{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .about-gall{
+        width: 350px;
+    }
+    .connect{
+        padding: 25px;
+        width: 754px;
+        border: 1px solid black;
+        border-radius: 5px;
+        margin-top: 20px;
+    }
+    .connect:hover{
+        background-color: rgb(222, 222, 222);
+    }
+    .box-7{
+        display: flex;
+        flex-direction: row;
+        gap:35px;
+        justify-content: center;
+    }
+    .analitics{
+        font-size: 40px;
+    }
+    .hr1{
+        border: none;
+        height: 3px;
+        margin: 0%;
+        background-color: green;
+    }
+    .social{
+        width: 200px;
+        height: 50px;
+    }
+    .first{
+        display: flex;
+        flex-direction: column;
+    }
+    .second{
+        display: flex;
+        flex-direction: column;
+    }
+    .third{
+        display: flex;
+        flex-direction: column;
+    }
+    .vieww{
+        padding: 10px;
+        width: 150px;
+        background-color: green;
+        border: none;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+    .vieww:hover{
+        background-color: white;
+        width: 150px;
+        border: 1px solid green;
+        color: rgb(6, 6, 6);
+        border-radius: 5px;
+    }
+    .box-8{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    .sign{
+        padding: 5px;
+        width: 80px;
+        background-color: green;
+        border: none;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        border-radius: 2px;
+        height: 30px;
+    }
+    .sign:hover{
+        background-color: white;
+        width: 80px;
+        border: 1px solid green;
+        color: rgb(6, 6, 6);
+        border-radius: 2px;
+        height: 30px;
+    }
+    .input{
+        width: 400px;
+        height: 30px;
+    }
+    .smth{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+    }
+    .four{
+        display: flex;
+        flex-direction: column;
+    }
+    .ending{
+        display: flex;
+        justify-content: center;
+    }
+    .more{
+        display: none;
+    }
+    .md{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .menuu{
+        display: none;
+    }
+    .menuuu{
+            display: flex;
+    }
+    .menu{
+        display:none;
+    }
+    .goin{
+        display: none;
+    }
+    @media screen and (max-width:550px) {
+        .top-1{
+            display: none;
+        }
+        .ddd{
+            display: none;
+        }
+        .rightt{
+            display: none;
+        }
+        .more{
+            display: flex;
+            width:30px;
+            height: 30px;
+        }
+        .box-1{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .img{
+            width: 100%;
+        }
+        .box-2{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .imgg{
+            width: 150px;
+            height: 80px;
+        }
+        .world{
+            display: flex;
+            flex-direction: row;
+        }
+        .none{
+            display: none;
+        }
+        .rrr{
+            margin-left: 25px;
+        }
+        .glob{
+            margin: 0%;
+        }
+        .graphgs{
+            width: 500px;
+            overflow-x: scroll;
+        }
+        .menuuu{
+            display: flex;
+        }
+        .box-4{
+            width: 500px;
+            height: 230px;
+            font-size:12px;
+        }
+        .row{
+            display: flex;
+            flex-direction: column;
+        }
+        .col{
+            font-size: 14px;
+            display: flex;
+            flex-direction: column;
+            margin-left: 40px;
+        }
+        .box-5{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .els{
+            width: 500px;
+            overflow-x: scroll;
+        }
+        .box-7{
+            display: flex;
+            flex-direction: column;
+        }
+        .md{
+            display: flex;
+            flex-direction: column;
+            gap: 10px; 
+        }
+        .big-box{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .about-gall{
+            display: flex;
+            flex-direction: column;
+            margin-left: 50px;
+        }
+        .connect{
+            width: 350px;
+        }
+        .box-8{
+            display:flex;
+            flex-direction: column;
+            gap:20px;
+            margin-left: 30px;
+        }
+        .imag{
+            width: 40px;
+            height: 40px;
+        }
+        .imagg{
+            width: 50px;
+            height: 50px;
+        }
+        .rightt{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .topp{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            width:450px;
+        }
+        .menu{
+            
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            width: 500px;
+            height: 800px;
+            position: absolute;
+            top: 1px;
+            background-color: white;
+            display: none;
+        }
+        .go{
+            display: flex;
+            font-size: 20px;
+            justify-content: space-between;
+            gap: 50px;
+            width:428px;
+        }
+        .gone{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .ggg{
+            border: none;
+            height: 1px;
+            margin-top: 20px;
+            background-color: gray;
+            
+        }
+        .topp{
+            padding: none;
+        }
+        .left{
+            padding: 10px;
+        }
+        .mennu{
+            margin-left: 10px;
+        }
+        .goin{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background-color: white;
+            position: absolute;
+            top:10px;
+            width:550px;
+            display: none;
+        }
+        .hr-2{
+            border: none;
+            height: 1px;
+            margin: 0%;
+            background-color: rgb(190, 190, 190);
+        }
+        .work{
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            margin-bottom: 10px;
+            margin-left: 20px;
+        }
+        .ourex{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-left: 20px;
+        }
+        .grey{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: #ccc;
+            width: 350px;
+            padding: 15px;
+            margin-left: 20px;
+        }
+
+    }
+</style>
+<body>
+    <div class="container">
+
+        <div class="top-1">
+            <span>ABOUT US</span>
+            <hr class="hrhrhr">
+            <span>CAREERS</span>
+            <hr class="hrhrhr">
+            <span>CONTUCT US</span>
+            <hr class="hrhrhr">
+            <span>SUBSCRIBE</span>
+        </div>
+        <hr class="hrhr">
+
+        <div class="top-2">
+            <div class="left">
+                <img class="more" src="more.png">
+               <h1>GALLUP</h1>
+               <div class="ddd">
+                <span>Workplace Advisory</span>
+               <span>CliftonStrangths</span>
+               <span>Research & Polling</span>
+               <span>Courses & Events</span>
+               <span>News & Insights</span>
+               </div>
+            </div>
+            <div class="right">
+                <div class="rightt">
+                    <span>Shop</span>
+                    <span>Sign In</span>
+                </div>
+                <img class="search" src="search.png">
+            </div>
+        </div>
+        <hr class="hrhr">
+
+        <div class="boxes">
+        <div class="box-1">
+            <div class="workplace">
+                <img class="img" src="img1.png">
+                <span>WORKPLACE</span>
+                <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur laborum necessitatibus commodi. Distinctio sequi iusto consectetur, consequatur reprehenderit minus. Dolor quos reiciendis aliquam rem.</p>
+            </div>
+            <div class="workplace">
+                <img class="img" src="img2.png">
+                <span>WORKPLACE</span>
+                <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur laborum necessitatibus commodi. Distinctio sequi iusto consectetur, consequatur reprehenderit minus. Dolor quos reiciendis aliquam rem.</p>
+            </div>
+            <div class="workplace">
+                <img class="img" src="img3.png">
+                <span>WORKPLACE</span>
+                <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur laborum necessitatibus commodi. Distinctio sequi iusto consectetur, consequatur reprehenderit minus. Dolor quos reiciendis aliquam rem.</p>
+            </div>
+        </div>
+
+        <div class="box-2">
+            <div class="world">
+                <img class="imgg" src="img4.png">
+                <div class="rrr">
+                   <span>WORKPLACE</span>
+                   <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                </div>   
+                   <p class="none">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur </p> 
+                
+            </div>
+            <div class="world">
+                <img class="imgg" src="img5.png">
+                <div class="rrr">
+                   <span>WORKPLACE</span>
+                   <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                   <p class="none">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur </p> 
+                </div>
+            </div>
+            <div class="world">
+                <img class="imgg" src="img6.png">
+                <div class="rrr">
+                   <span>WORKPLACE</span>
+                   <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                   <p class="none">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse nam animi corporis voluptatum, dolore pariatur </p> 
+                </div>
+            </div>
+            <div class="trending">
+                <h1>Trending Insights</h1>
+                <span class="vol">Volunteerism Has Recovered From</span>
+                <span class="vol">Volunteerism Has Recovered From</span>
+                <span class="vol">Volunteerism Has Recovered From</span>
+                <span class="vol">Volunteerism Has Recovered From</span>
+                <span class="vol">Volunteerism Has Recovered From</span>
+            </div>
+        </div>
+        
+        <div class="box-3">
+            <div class="glob">
+                <h1>Global Indicators</h1>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit.</span>
+            </div>
+                
+                <div class="graphgs">
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                <div class="graph">
+                    <img class="imggg" src="img7.png">
+                    <span class="indicator">INDICATOR</span>
+                    <span>Employee Engagement</span>
+                </div>
+                </div>
+        </div>
+        <div class="box-4">
+            <h1 class="west">West Health Galup Center<br> on Healthcare</h1>
+            <span class="west">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid eum explicabo est<br> earum aut eos, debitis aspernatur quae, dignissimos nulla quos accusamus eveniet nam odit<br> autem tenetur sed fugit corrupti!</span>
+            <button class="view">VIEW THE CENTER</button>
+        </div>
+        <div class="box-5">
+            <div class="col">
+                <h1>New State Ranking Expose<br> Crack in America's<br> Healthcare System</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quibusdam natus aliquid cum qui a nihil soluta. Vero atque totam perspiciatis quaerat ipsum saepe iure placeat nulla, velit neque sint?</p>
+            </div>
+            <div class="row">
+                <img class="imgggg" src="img8.png">
+                <div class="toge">
+                    <span>WELCOME</span>
+                    <h5>How Do Americans Experience<br> Healthcare in State?</h5>
+                </div>
+            </div>
+        </div>
+        <div class="box-6">
+            <h1 class="reports">More Reports</h1>
+            <div class="els">
+            <div class="el1">
+                <img class="imggggg" src="img9.png">
+                <span class="report">Report</span>
+                <span>State of the Global Workplace Report</span>
+            </div>
+            <div class="el1">
+                <img class="imggggg" src="img10.png">
+                <span class="report">Report</span>
+                <span>State of the Global Workplace Report</span>
+            </div>
+            <div class="el1">
+                <img class="imggggg" src="img11.png">
+                <span class="report">Report</span>
+                <span>State of the Global Workplace Report</span>
+            </div>
+            <div class="el1">
+                <img class="imggggg" src="img12.png">
+                <span class="report">Report</span>
+                <span>State of the Global Workplace Report</span>
+            </div>
+            </div>
+        </div>
+        <div class="box-7">
+            <div class="about-gall">
+                <h1 class="analitics">Analytics & Advice<br> That Empower<br> Leaders</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ab qui, magnam aperiam quis hic, beatae dolor odio facere saepe modi dicta inventore ut? Sunt eaque fuga neque dicta modi!</p>
+                <span>LEARN MORE ABOUT US ></span>
+            </div>
+
+            <div class="big-box">
+              <div class="experience">
+                <div class="md">
+                <div class="bd">
+                    <span>OUR EXPERIENCE</span>
+                    <h3>90+ years</h3>
+                    <p>of public opininon survey<br>reachest expertise</p>
+                    <span>See our latest<br> insights > </span>
+                </div>
+                <div class="bd">
+                    <span>OUR EXPERIENCE</span>
+                    <h3>90+ years</h3>
+                    <p>of public opininon survey<br>reachest expertise</p>
+                    <span>See our latest<br> insights > </span>
+                </div>
+                </div>
+                <div class="md">
+                <div class="bd">
+                    <span>OUR EXPERIENCE</span>
+                    <h3>90+ years</h3>
+                    <p>of public opininon survey<br>reachest expertise</p>
+                    <span>See our latest<br> insights > </span>
+                </div>
+                <div class="bd">
+                    <span>OUR EXPERIENCE</span>
+                    <h3>90+ years</h3>
+                    <p>of public opininon survey<br>reachest expertise</p>
+                    <span>See our latest<br> insights > </span>
+                </div>
+                </div>
+             </div>
+             <div class="connect">
+                <h1>Connect With Us</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur elit. Illo, sunt, nesciunt.</p>
+                <span>Cotact Us > </span>
+             </div>
+            </div>
+        </div>
+        <hr class="hr1">
+
+        <div class="box-8">
+            <div class="first">
+                <h1>GALLUP</h1>
+                <img class="social" src="socialm.png">
+            </div>
+            <div class="second">
+                <span>About Us</span>
+                <span>Careers</span>
+                <span>Location</span>
+                <span>News</span>
+                <span>Store</span>
+            </div>
+            <div class="third">
+                <span>Media Center</span>
+                <span>Gallup Speakers</span>
+                <span>Customer Support</span>
+                <button class="vieww">CONTACT US</button>
+            </div>
+            <div class="four">
+                <span>Subscribe to Our Latest Insights</span>
+                <div class="smth">
+                    <input class="input" type="search">
+                    <button class="sign">SIGN UP</button>
+                </div>   
+            </div>
+        </div>
+        <p class="ending">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam, saepe molestiae rem voluptatem velit pariatur dolorem. </p>
+        </div>
+        <div class="menu">
+            <div class="topp">
+                <div class="rightt">
+                    <img class="imag" src="no.png">
+                    <h1>GALLUP</h1>
+                </div>
+                <div class="leftt">
+                    <img class="imagg" src="search.png">
+                </div>
+            </div>
+            <div class="mennu">
+                <div class="gone">
+                <div class="go">
+                    <span>Workplace Advicory</span>
+                    <span class="greengo"> > </span>
+                </div>
+                <div class="go">
+                    <span>CliftonStrenghts</span>
+                    <span class="greengo"> > </span>
+                </div>
+                <div class="go">
+                    <span>Research & Polling</span>
+                    <span class="greengo"> > </span>
+                </div>
+                <div class="go">
+                    <span>News & Insights</span>
+                    <span class="greengo"> > </span>
+                </div>
+                <div class="go">
+                    <span>Courses & Events</span>
+                    <span class="greengo"> > </span>
+                </div>
+                <div class="go">
+                    <span>Shop</span>
+                </div>
+                <div class="go">
+                    <span>Sign in</span>
+                </div>
+                </div>
+
+                <hr class="ggg">
+
+                <div class="gone">
+                <div class="go">
+                    <span>About Us</span>
+                </div>
+                <div class="go">
+                    <span>Careers</span>
+                </div>
+                <div class="go">
+                    <span>Contact Us</span>
+                </div>
+                <div class="go">
+                    <span>Subscribe</span>
+                </div>
+                </div>
+                
+            </div>
+        </div>
+        <div class="goin">
+            <div class="topp">
+                <div class="rightt">
+                    <img class="imag" src="no.png">
+                    <h1>GALLUP</h1>
+                </div>
+                <div class="leftt">
+                    <img class="imagg" src="search.png">
+                </div>
+            </div>
+            <div class="work">
+                <span> < </span>
+                <span> Work place Advisory</span>
+            </div>
+            <hr class="hr-2">
+            <div class="ourex">
+                <h4>Our Expertise</h4>
+                <span>Employee Engagement & Experience</span>
+                <span>Organizational Culture</span>
+                <span>Leadership Development</span>
+                <span>Talent Identification & Hiring</span>
+                <span>Customer Centricity</span>
+                <span>Wellbeing</span>
+                <span>CliftonStrenght for Organizations</span>
+                <span>AI Adoption</span>
+                <span>Science of Teams</span>
+                <span>View More</span>
+            </div>
+            <div class="grey">
+                <h4>Our Platform</h4>
+                <span>Gallup Access Platform</span>
+                <span>Q 12 Survey</span>
+                <span>Emplayee Surveys</span>
+            </div>
+        </div>
+    </div>
+    <script>
+       let burger = document.querySelector(".more")
+       let menu = document.querySelector(".menu")
+        burger.addEventListener("click", function(){
+            menu.style.display = "flex"
+        });
+        let no = document.querySelector(".imag")
+        no.addEventListener("click" , function(){
+            menu.style.display = "none"
+        });
+        let into = document.querySelector(".greengo")
+        let page = document.querySelector(".goin")
+        into.addEventListener("click", function(){
+            page.style.display = "flex"
+        });
+        let not = document.querySelector(".imag")
+        not.addEventListener("click" , function(){
+            page.style.display = "none"
+        });
+    </script>
+</body>
+</html>
